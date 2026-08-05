@@ -1,0 +1,301 @@
+Patient_ID,Visit_Date,Department,Gender,Age,Diagnosis,Wait_Time_Minutes,Treatment_Status,Billing_Amount
+P0001,2026-02-05,General Medicine,Male,15,Diabetes,35,Discharged,18646.36
+P0002,2026-01-04,Pediatrics,Male,55,Viral Infection,44,Discharged,6200.19
+P0003,2026-01-29,Pediatrics,Female,26,Asthma,21,Admitted,19090.78
+P0004,2026-02-05,General Medicine,Female,55,Flu,39,Discharged,23951.72
+P0005,2026-01-13,Emergency,Female,12,Accident,24,Discharged,1564.54
+P0006,2026-01-11,Pediatrics,Female,16,Fever,47,Discharged,20820.41
+P0007,2026-01-06,Pediatrics,Male,25,Viral Infection,18,Admitted,21455.28
+P0008,2026-03-23,Neurology,Female,36,Seizure,8,Admitted,4485.03
+P0009,2026-03-31,Cardiology,Female,86,Arrhythmia,58,Discharged,4692.9
+P0010,2026-02-04,Cardiology,Female,60,Arrhythmia,24,Admitted,16179.99
+P0011,2026-01-30,General Medicine,Male,42,Flu,49,Discharged,2121.62
+P0012,2026-02-20,Cardiology,Female,84,Arrhythmia,5,Admitted,16249.87
+P0013,2026-03-13,Orthopedics,Male,18,Back Pain,6,Discharged,14796.56
+P0014,2026-01-12,Cardiology,Female,18,Arrhythmia,27,Admitted,21597.02
+P0015,2026-03-18,General Medicine,Female,21,Diabetes,51,Admitted,13463.3
+P0016,2026-03-24,General Medicine,Female,15,Hypertension,41,Discharged,7690.75
+P0017,2026-03-06,Neurology,Female,1,Stroke,36,Discharged,15819.85
+P0018,2026-03-11,Cardiology,Male,48,Hypertension,13,Admitted,23099.63
+P0019,2026-01-03,Pediatrics,Female,42,Asthma,48,Admitted,20265.98
+P0020,2026-01-11,Emergency,Male,31,Dehydration,46,Admitted,20492.57
+P0021,2026-03-12,Cardiology,Female,17,Arrhythmia,46,Discharged,24126.89
+P0022,2026-03-27,General Medicine,Female,40,Gastritis,53,Discharged,11233.45
+P0023,2026-01-09,Emergency,Male,32,Fever,22,Discharged,5895.33
+P0024,2026-01-30,General Medicine,Male,81,Flu,55,Discharged,1269.62
+P0025,2026-02-05,Emergency,Male,66,Dehydration,28,Discharged,23420.1
+P0026,2026-03-02,Pediatrics,Male,61,Viral Infection,24,Admitted,5165.04
+P0027,2026-02-24,General Medicine,Female,56,Diabetes,5,Discharged,16509.66
+P0028,2026-01-14,Emergency,Female,52,Accident,54,Discharged,5160.12
+P0029,2026-02-05,Cardiology,Male,55,Hypertension,5,Discharged,20296.54
+P0030,2026-01-12,Emergency,Male,84,Injury,43,Admitted,21293.05
+P0031,2026-01-28,Neurology,Female,63,Dizziness,60,Discharged,552.81
+P0032,2026-02-24,Orthopedics,Female,59,Sprain,5,Discharged,18397.38
+P0033,2026-01-28,Cardiology,Female,25,Hypertension,58,Discharged,18825.4
+P0034,2026-03-06,Emergency,Female,75,Fever,30,Admitted,13512.59
+P0035,2026-01-09,Pediatrics,Male,11,Asthma,12,Discharged,3437.22
+P0036,2026-03-21,Pediatrics,Male,77,Fever,19,Discharged,16605.64
+P0037,2026-01-31,Orthopedics,Female,27,Fracture,34,Discharged,11702.0
+P0038,2026-01-10,Emergency,Male,59,Injury,44,Discharged,12894.18
+P0039,2026-02-17,Orthopedics,Male,9,Fracture,30,Discharged,7911.67
+P0040,2026-03-26,General Medicine,Female,71,Flu,53,Discharged,22014.11
+P0041,2026-02-04,Emergency,Male,14,Chest Pain,32,Discharged,17343.68
+P0042,2026-01-07,Pediatrics,Female,63,Fever,47,Discharged,10877.61
+P0043,2026-01-17,Emergency,Female,1,Accident,25,Admitted,14016.17
+P0044,2026-01-10,Pediatrics,Male,2,Asthma,24,Admitted,17429.98
+P0045,2026-03-16,Pediatrics,Female,5,Viral Infection,16,Discharged,9433.96
+P0046,2026-03-27,Orthopedics,Male,27,Sprain,28,Discharged,19612.85
+P0047,2026-01-21,Pediatrics,Male,20,Fever,67,Admitted,1107.27
+P0048,2026-02-04,Neurology,Male,86,Dizziness,30,Discharged,17681.32
+P0049,2026-01-26,Emergency,Male,61,Injury,43,Discharged,19985.96
+P0050,2026-02-21,Cardiology,Male,4,Heart Failure,16,Discharged,21676.65
+P0051,2026-03-28,Orthopedics,Female,83,Back Pain,57,Admitted,3325.87
+P0052,2026-01-05,Cardiology,Female,75,Heart Failure,32,Discharged,11146.81
+P0053,2026-02-19,Neurology,Male,78,Stroke,44,Discharged,11183.41
+P0054,2026-03-27,Orthopedics,Male,56,Fracture,28,Admitted,15767.31
+P0055,2026-03-27,General Medicine,Female,39,Gastritis,19,Discharged,3618.55
+P0056,2026-03-20,General Medicine,Male,49,Diabetes,44,Discharged,10448.84
+P0057,2026-02-25,Orthopedics,Male,37,Joint Pain,40,Discharged,11323.76
+P0058,2026-03-26,Pediatrics,Male,61,Fever,11,Discharged,13128.57
+P0059,2026-01-29,Emergency,Female,31,Dehydration,38,Discharged,24606.43
+P0060,2026-03-22,Emergency,Female,59,Accident,25,Discharged,18099.47
+P0061,2026-01-19,Neurology,Male,52,Migraine,33,Admitted,19366.13
+P0062,2026-03-31,Neurology,Male,29,Stroke,33,Discharged,1730.35
+P0063,2026-03-01,Emergency,Male,59,Accident,8,Discharged,23775.97
+P0064,2026-03-12,Pediatrics,Female,65,Allergy,5,Discharged,4399.37
+P0065,2026-03-23,Neurology,Male,34,Dizziness,29,Discharged,6361.52
+P0066,2026-02-04,Emergency,Male,37,Fever,65,Discharged,22379.16
+P0067,2026-02-19,Cardiology,Male,20,Chest Pain,25,Discharged,10486.18
+P0068,2026-02-23,Neurology,Male,8,Migraine,8,Discharged,19360.0
+P0069,2026-01-01,Pediatrics,Female,49,Allergy,49,Discharged,22345.22
+P0070,2026-03-04,Pediatrics,Male,70,Viral Infection,29,Discharged,11177.98
+P0071,2026-01-22,Neurology,Female,44,Dizziness,56,Admitted,13586.03
+P0072,2026-01-11,Pediatrics,Male,73,Allergy,5,Discharged,3824.64
+P0073,2026-02-18,Cardiology,Female,7,Heart Failure,25,Discharged,22051.18
+P0074,2026-03-02,Neurology,Male,33,Seizure,52,Discharged,13715.77
+P0075,2026-03-25,Cardiology,Male,84,Arrhythmia,39,Discharged,21061.11
+P0076,2026-03-27,Cardiology,Female,17,Chest Pain,36,Discharged,23720.05
+P0077,2026-01-22,General Medicine,Female,33,Hypertension,5,Discharged,19555.9
+P0078,2026-02-09,Orthopedics,Male,14,Sprain,6,Discharged,22746.64
+P0079,2026-03-17,Neurology,Male,26,Migraine,25,Discharged,19425.78
+P0080,2026-03-10,Pediatrics,Female,6,Fever,11,Discharged,9578.99
+P0081,2026-01-14,Emergency,Female,54,Injury,19,Admitted,11763.61
+P0082,2026-03-20,Neurology,Female,23,Dizziness,41,Admitted,13685.24
+P0083,2026-02-11,Neurology,Female,56,Stroke,55,Discharged,22099.96
+P0084,2026-02-13,Neurology,Female,73,Stroke,7,Discharged,21348.34
+P0085,2026-02-03,Neurology,Female,28,Migraine,15,Discharged,7268.58
+P0086,2026-01-31,Pediatrics,Male,25,Asthma,66,Admitted,12470.16
+P0087,2026-02-27,General Medicine,Female,61,Flu,37,Discharged,17448.79
+P0088,2026-03-02,General Medicine,Female,75,Flu,27,Discharged,8922.06
+P0089,2026-02-04,Orthopedics,Female,90,Joint Pain,30,Admitted,8230.92
+P0090,2026-02-05,Cardiology,Female,28,Heart Failure,47,Admitted,24426.87
+P0091,2026-01-30,Emergency,Female,25,Fever,25,Discharged,3601.28
+P0092,2026-03-31,Emergency,Female,71,Accident,46,Admitted,16127.81
+P0093,2026-03-02,Emergency,Female,2,Accident,18,Admitted,6685.72
+P0094,2026-03-04,Emergency,Female,9,Fever,37,Discharged,15921.42
+P0095,2026-01-11,Cardiology,Female,20,Arrhythmia,44,Admitted,15354.78
+P0096,2026-02-26,Pediatrics,Female,49,Allergy,34,Discharged,14918.87
+P0097,2026-03-20,Orthopedics,Male,73,Back Pain,42,Admitted,15825.12
+P0098,2026-01-31,General Medicine,Male,11,Diabetes,32,Discharged,2339.09
+P0099,2026-02-07,Neurology,Female,58,Migraine,49,Discharged,21560.36
+P0100,2026-03-22,General Medicine,Female,30,Hypertension,38,Discharged,20195.69
+P0101,2026-03-24,Neurology,Male,15,Seizure,43,Discharged,1961.13
+P0102,2026-02-26,Pediatrics,Female,73,Allergy,46,Discharged,17372.61
+P0103,2026-02-26,Orthopedics,Female,65,Back Pain,39,Discharged,8396.88
+P0104,2026-03-28,Emergency,Male,12,Fever,37,Admitted,14592.38
+P0105,2026-01-23,General Medicine,Male,35,Gastritis,9,Admitted,4946.48
+P0106,2026-03-02,General Medicine,Male,63,Diabetes,39,Discharged,8666.06
+P0107,2026-03-30,Cardiology,Female,43,Hypertension,8,Discharged,19132.24
+P0108,2026-02-02,Neurology,Female,12,Dizziness,35,Discharged,24269.53
+P0109,2026-02-22,Pediatrics,Female,1,Allergy,55,Discharged,12713.08
+P0110,2026-03-12,Emergency,Female,27,Accident,42,Discharged,7556.71
+P0111,2026-01-21,Emergency,Male,4,Fever,33,Discharged,6005.17
+P0112,2026-03-05,Neurology,Male,16,Seizure,37,Admitted,7650.61
+P0113,2026-02-01,Neurology,Female,62,Stroke,25,Discharged,15184.75
+P0114,2026-02-13,Emergency,Female,36,Fever,37,Admitted,12939.57
+P0115,2026-01-20,Orthopedics,Female,39,Sprain,15,Discharged,19190.38
+P0116,2026-03-31,Neurology,Male,42,Dizziness,41,Discharged,9882.79
+P0117,2026-02-18,Emergency,Female,41,Accident,14,Admitted,24530.04
+P0118,2026-01-13,Emergency,Female,17,Dehydration,52,Admitted,11287.5
+P0119,2026-02-22,Neurology,Male,2,Seizure,67,Discharged,19647.37
+P0120,2026-03-25,Orthopedics,Female,80,Sprain,5,Discharged,8549.86
+P0121,2026-03-11,Orthopedics,Female,81,Joint Pain,41,Discharged,23062.76
+P0122,2026-01-13,General Medicine,Female,12,Diabetes,36,Admitted,17745.33
+P0123,2026-01-04,Neurology,Female,22,Stroke,65,Discharged,9683.61
+P0124,2026-03-14,Cardiology,Female,68,Arrhythmia,44,Discharged,4911.39
+P0125,2026-03-21,Emergency,Female,79,Chest Pain,26,Discharged,6188.62
+P0126,2026-03-01,Neurology,Male,33,Stroke,15,Admitted,17101.47
+P0127,2026-03-17,Emergency,Female,57,Chest Pain,21,Discharged,11692.48
+P0128,2026-01-14,Cardiology,Female,50,Heart Failure,78,Discharged,14512.11
+P0129,2026-03-26,General Medicine,Male,38,Diabetes,33,Admitted,19568.63
+P0130,2026-01-30,Pediatrics,Female,64,Asthma,36,Discharged,9131.86
+P0131,2026-03-22,Pediatrics,Male,33,Viral Infection,55,Discharged,19820.96
+P0132,2026-01-12,Pediatrics,Male,47,Allergy,49,Admitted,8504.62
+P0133,2026-03-11,Cardiology,Male,26,Arrhythmia,47,Discharged,7176.92
+P0134,2026-02-13,Orthopedics,Female,62,Fracture,22,Admitted,11974.12
+P0135,2026-03-13,Cardiology,Female,29,Chest Pain,13,Discharged,13646.02
+P0136,2026-03-16,Orthopedics,Female,87,Back Pain,58,Discharged,16144.46
+P0137,2026-03-02,Emergency,Male,87,Injury,71,Discharged,22923.77
+P0138,2026-03-31,General Medicine,Female,9,Hypertension,40,Discharged,10503.25
+P0139,2026-03-05,Emergency,Female,5,Chest Pain,44,Discharged,10021.82
+P0140,2026-03-17,General Medicine,Female,90,Gastritis,43,Admitted,4285.81
+P0141,2026-03-20,General Medicine,Female,13,Gastritis,5,Discharged,9577.98
+P0142,2026-01-13,Neurology,Female,31,Seizure,59,Admitted,9499.71
+P0143,2026-01-25,Emergency,Female,51,Injury,78,Admitted,2746.0
+P0144,2026-01-07,General Medicine,Male,82,Hypertension,26,Admitted,6467.44
+P0145,2026-03-12,Pediatrics,Male,27,Asthma,38,Admitted,8549.71
+P0146,2026-01-19,Pediatrics,Female,1,Asthma,47,Admitted,13735.28
+P0147,2026-01-17,Emergency,Male,85,Injury,66,Discharged,8432.4
+P0148,2026-02-23,Orthopedics,Male,7,Sprain,37,Discharged,18768.8
+P0149,2026-02-27,Neurology,Male,47,Seizure,5,Discharged,19689.06
+P0150,2026-01-08,Neurology,Male,83,Dizziness,33,Admitted,21258.81
+P0151,2026-02-26,General Medicine,Female,14,Flu,41,Discharged,2109.21
+P0152,2026-02-18,Pediatrics,Female,82,Allergy,38,Admitted,13498.64
+P0153,2026-01-13,Pediatrics,Female,78,Asthma,37,Discharged,22003.8
+P0154,2026-02-22,Neurology,Male,58,Dizziness,26,Discharged,11610.72
+P0155,2026-02-24,General Medicine,Female,13,Gastritis,29,Admitted,17327.12
+P0156,2026-01-12,Emergency,Male,12,Chest Pain,47,Discharged,18742.43
+P0157,2026-03-17,Cardiology,Male,72,Chest Pain,57,Discharged,10564.81
+P0158,2026-03-18,General Medicine,Female,7,Hypertension,28,Discharged,3038.21
+P0159,2026-01-29,Cardiology,Female,85,Heart Failure,44,Discharged,3314.69
+P0160,2026-03-13,Pediatrics,Female,29,Viral Infection,21,Admitted,20551.46
+P0161,2026-01-04,Pediatrics,Female,85,Viral Infection,46,Discharged,8825.7
+P0162,2026-01-09,Cardiology,Female,19,Hypertension,60,Discharged,16012.71
+P0163,2026-02-18,Emergency,Male,68,Dehydration,20,Discharged,18179.1
+P0164,2026-01-20,Pediatrics,Male,11,Viral Infection,42,Discharged,15637.04
+P0165,2026-03-04,Orthopedics,Female,57,Back Pain,20,Discharged,13052.48
+P0166,2026-03-28,Neurology,Female,15,Seizure,23,Discharged,12422.5
+P0167,2026-03-18,Emergency,Female,29,Chest Pain,46,Admitted,19300.06
+P0168,2026-01-01,Orthopedics,Male,42,Joint Pain,39,Discharged,11051.05
+P0169,2026-03-06,Neurology,Male,69,Migraine,10,Discharged,10228.24
+P0170,2026-01-10,Neurology,Female,3,Dizziness,25,Admitted,14606.1
+P0171,2026-02-07,General Medicine,Female,82,Gastritis,37,Discharged,20132.39
+P0172,2026-02-25,General Medicine,Male,47,Gastritis,37,Admitted,6461.25
+P0173,2026-02-09,Pediatrics,Female,11,Viral Infection,34,Admitted,2371.29
+P0174,2026-02-14,Pediatrics,Male,66,Asthma,22,Discharged,23976.47
+P0175,2026-02-02,Cardiology,Male,14,Arrhythmia,42,Admitted,16559.97
+P0176,2026-03-14,General Medicine,Female,64,Flu,58,Admitted,11498.18
+P0177,2026-02-26,General Medicine,Male,41,Diabetes,52,Discharged,7229.5
+P0178,2026-02-09,Orthopedics,Male,65,Back Pain,43,Discharged,1421.38
+P0179,2026-03-20,Orthopedics,Male,10,Fracture,20,Discharged,23878.67
+P0180,2026-02-11,Neurology,Male,74,Migraine,25,Discharged,12783.5
+P0181,2026-01-11,Neurology,Female,14,Dizziness,23,Discharged,11225.08
+P0182,2026-02-16,Pediatrics,Male,67,Allergy,34,Discharged,7430.89
+P0183,2026-03-22,Orthopedics,Male,87,Back Pain,31,Discharged,17120.29
+P0184,2026-02-12,Orthopedics,Male,85,Back Pain,29,Discharged,16758.5
+P0185,2026-01-17,Orthopedics,Female,84,Back Pain,5,Discharged,9728.64
+P0186,2026-03-24,Cardiology,Male,86,Hypertension,11,Discharged,12957.97
+P0187,2026-01-28,Orthopedics,Male,40,Joint Pain,18,Discharged,24999.43
+P0188,2026-03-06,Emergency,Male,38,Dehydration,60,Admitted,20960.44
+P0189,2026-03-21,Emergency,Female,85,Dehydration,46,Discharged,20867.95
+P0190,2026-02-22,Cardiology,Male,57,Chest Pain,47,Discharged,18129.85
+P0191,2026-01-30,Pediatrics,Female,37,Asthma,19,Admitted,11990.88
+P0192,2026-03-01,Orthopedics,Female,87,Sprain,31,Admitted,19564.04
+P0193,2026-02-02,Cardiology,Male,26,Hypertension,54,Discharged,23390.19
+P0194,2026-02-04,Orthopedics,Male,11,Sprain,41,Discharged,13077.14
+P0195,2026-02-14,Emergency,Female,29,Accident,51,Discharged,9662.06
+P0196,2026-01-04,Emergency,Male,48,Chest Pain,27,Discharged,2927.54
+P0197,2026-02-06,Cardiology,Male,18,Chest Pain,52,Admitted,19091.61
+P0198,2026-01-11,Neurology,Male,79,Stroke,24,Discharged,5783.54
+P0199,2026-01-15,Pediatrics,Female,78,Allergy,37,Discharged,6341.77
+P0200,2026-03-18,Emergency,Female,15,Dehydration,21,Discharged,15982.9
+P0201,2026-02-24,Cardiology,Female,19,Hypertension,51,Discharged,5089.19
+P0202,2026-03-09,Pediatrics,Male,47,Viral Infection,35,Discharged,19767.1
+P0203,2026-03-23,Neurology,Male,61,Migraine,21,Admitted,9248.8
+P0204,2026-03-16,Orthopedics,Male,31,Fracture,46,Admitted,8646.71
+P0205,2026-03-24,Orthopedics,Female,70,Joint Pain,49,Discharged,17537.04
+P0206,2026-01-05,Cardiology,Female,9,Arrhythmia,62,Discharged,1573.25
+P0207,2026-03-07,Emergency,Female,41,Injury,8,Discharged,1397.21
+P0208,2026-03-25,Orthopedics,Male,46,Back Pain,54,Discharged,3549.64
+P0209,2026-02-19,Neurology,Female,52,Seizure,28,Discharged,9500.0
+P0210,2026-02-25,Emergency,Male,55,Dehydration,44,Discharged,20647.36
+P0211,2026-01-11,Orthopedics,Male,42,Joint Pain,27,Discharged,18082.74
+P0212,2026-02-27,General Medicine,Female,57,Flu,48,Discharged,21815.91
+P0213,2026-03-23,Pediatrics,Female,56,Fever,78,Discharged,16119.06
+P0214,2026-01-04,Pediatrics,Male,87,Allergy,29,Discharged,15385.54
+P0215,2026-01-31,Emergency,Male,17,Dehydration,38,Discharged,14397.49
+P0216,2026-02-17,Cardiology,Female,87,Arrhythmia,18,Discharged,19195.57
+P0217,2026-02-10,Pediatrics,Female,47,Allergy,26,Discharged,18524.03
+P0218,2026-02-03,Pediatrics,Male,50,Asthma,23,Admitted,17748.93
+P0219,2026-01-26,Pediatrics,Female,37,Allergy,60,Discharged,22517.64
+P0220,2026-03-27,Emergency,Female,88,Dehydration,59,Discharged,2091.01
+P0221,2026-03-31,Orthopedics,Male,39,Joint Pain,14,Discharged,3473.38
+P0222,2026-01-04,Cardiology,Female,31,Chest Pain,10,Discharged,14520.8
+P0223,2026-01-09,Pediatrics,Male,17,Allergy,9,Discharged,13379.54
+P0224,2026-02-10,Pediatrics,Male,10,Fever,101,Discharged,11524.38
+P0225,2026-01-17,Cardiology,Male,71,Arrhythmia,5,Discharged,3541.95
+P0226,2026-02-11,Orthopedics,Male,22,Back Pain,51,Admitted,6024.02
+P0227,2026-03-23,Emergency,Male,33,Fever,48,Discharged,15553.49
+P0228,2026-03-17,Pediatrics,Male,83,Fever,31,Admitted,4277.76
+P0229,2026-01-11,Pediatrics,Male,6,Allergy,59,Discharged,16452.68
+P0230,2026-03-05,Pediatrics,Male,82,Fever,42,Admitted,13866.65
+P0231,2026-02-08,Neurology,Female,32,Dizziness,8,Discharged,10682.73
+P0232,2026-02-10,Cardiology,Male,44,Heart Failure,42,Admitted,8323.25
+P0233,2026-03-07,Neurology,Female,17,Stroke,20,Discharged,7053.06
+P0234,2026-02-07,Cardiology,Male,13,Chest Pain,29,Admitted,21672.01
+P0235,2026-03-15,Cardiology,Female,21,Chest Pain,32,Discharged,24901.25
+P0236,2026-01-03,Neurology,Female,40,Dizziness,23,Discharged,10134.43
+P0237,2026-01-07,Cardiology,Female,28,Chest Pain,54,Admitted,16529.37
+P0238,2026-01-14,Orthopedics,Male,69,Back Pain,41,Discharged,22120.17
+P0239,2026-02-21,Neurology,Male,47,Dizziness,56,Discharged,7570.74
+P0240,2026-03-21,Pediatrics,Female,58,Viral Infection,42,Discharged,3410.87
+P0241,2026-03-13,Neurology,Female,48,Migraine,62,Discharged,12973.5
+P0242,2026-02-12,Emergency,Male,5,Injury,23,Admitted,13223.65
+P0243,2026-02-11,Pediatrics,Male,66,Fever,49,Discharged,15604.26
+P0244,2026-03-14,Pediatrics,Female,44,Fever,28,Discharged,20485.85
+P0245,2026-02-23,Orthopedics,Male,87,Fracture,7,Admitted,17357.07
+P0246,2026-03-25,Pediatrics,Female,61,Asthma,18,Admitted,19515.97
+P0247,2026-01-22,General Medicine,Female,7,Hypertension,6,Admitted,9814.66
+P0248,2026-01-25,Emergency,Male,74,Injury,30,Discharged,8185.47
+P0249,2026-02-22,Neurology,Male,89,Migraine,10,Discharged,21285.24
+P0250,2026-03-13,General Medicine,Male,18,Gastritis,34,Discharged,16724.56
+P0251,2026-03-10,Orthopedics,Female,23,Back Pain,25,Admitted,18162.65
+P0252,2026-02-01,Pediatrics,Male,62,Fever,49,Discharged,7813.23
+P0253,2026-02-10,Orthopedics,Female,27,Back Pain,12,Admitted,18180.78
+P0254,2026-02-20,Emergency,Female,74,Injury,37,Admitted,23887.92
+P0255,2026-01-11,Orthopedics,Female,6,Joint Pain,23,Discharged,12237.44
+P0256,2026-01-18,Pediatrics,Female,35,Asthma,50,Discharged,18651.83
+P0257,2026-03-23,Cardiology,Male,7,Arrhythmia,35,Discharged,12073.9
+P0258,2026-02-22,Emergency,Male,71,Accident,43,Discharged,22075.86
+P0259,2026-02-06,Neurology,Male,84,Stroke,23,Admitted,2691.79
+P0260,2026-02-23,Pediatrics,Male,5,Viral Infection,58,Admitted,4806.82
+P0261,2026-02-07,Neurology,Male,64,Seizure,36,Discharged,3128.87
+P0262,2026-01-18,Orthopedics,Female,59,Joint Pain,33,Admitted,11966.51
+P0263,2026-02-28,Emergency,Male,43,Chest Pain,17,Discharged,8759.25
+P0264,2026-01-23,Pediatrics,Male,87,Allergy,11,Discharged,16148.78
+P0265,2026-01-12,Neurology,Female,66,Stroke,28,Admitted,12197.63
+P0266,2026-01-31,Emergency,Female,34,Chest Pain,39,Discharged,7041.36
+P0267,2026-02-03,Orthopedics,Male,75,Back Pain,19,Discharged,3396.51
+P0268,2026-03-30,Cardiology,Female,52,Heart Failure,12,Discharged,22945.19
+P0269,2026-01-29,Orthopedics,Male,79,Back Pain,54,Discharged,24726.53
+P0270,2026-03-10,Neurology,Female,90,Stroke,29,Admitted,20727.29
+P0271,2026-03-09,General Medicine,Male,77,Diabetes,8,Discharged,14322.13
+P0272,2026-03-15,Pediatrics,Male,65,Allergy,44,Discharged,4531.16
+P0273,2026-03-16,Emergency,Male,88,Injury,5,Discharged,1863.08
+P0274,2026-03-14,Pediatrics,Female,54,Fever,37,Discharged,11828.27
+P0275,2026-02-02,General Medicine,Female,3,Flu,47,Discharged,1609.6
+P0276,2026-01-09,General Medicine,Male,9,Flu,7,Admitted,12065.74
+P0277,2026-03-24,Neurology,Male,24,Dizziness,60,Discharged,24824.99
+P0278,2026-01-11,Neurology,Female,49,Stroke,31,Discharged,16713.92
+P0279,2026-01-23,General Medicine,Male,45,Diabetes,52,Discharged,24478.75
+P0280,2026-03-28,Emergency,Female,39,Accident,34,Discharged,10891.14
+P0281,2026-02-14,Cardiology,Female,32,Hypertension,41,Admitted,19254.5
+P0282,2026-01-31,General Medicine,Male,54,Diabetes,44,Discharged,2971.97
+P0283,2026-02-01,Neurology,Male,77,Migraine,33,Discharged,5823.1
+P0284,2026-01-30,Cardiology,Female,65,Heart Failure,16,Admitted,18422.18
+P0285,2026-01-31,Pediatrics,Female,77,Fever,31,Discharged,5915.55
+P0286,2026-03-22,Orthopedics,Male,8,Fracture,44,Discharged,14118.34
+P0287,2026-03-09,Orthopedics,Female,83,Sprain,27,Discharged,9723.27
+P0288,2026-01-19,Cardiology,Female,29,Chest Pain,51,Admitted,22911.16
+P0289,2026-02-19,Neurology,Male,72,Seizure,35,Discharged,23094.54
+P0290,2026-01-07,Emergency,Male,69,Dehydration,47,Discharged,17004.96
+P0291,2026-03-17,Emergency,Male,10,Chest Pain,31,Discharged,21802.11
+P0292,2026-01-25,Orthopedics,Male,2,Sprain,12,Admitted,3374.25
+P0293,2026-02-20,Cardiology,Male,90,Heart Failure,54,Admitted,9826.21
+P0294,2026-03-07,Orthopedics,Female,34,Sprain,23,Admitted,11917.1
+P0295,2026-02-10,Orthopedics,Female,27,Back Pain,15,Discharged,4075.11
+P0296,2026-02-07,Pediatrics,Female,75,Allergy,46,Discharged,8581.7
+P0297,2026-03-12,Pediatrics,Female,32,Allergy,19,Discharged,20629.0
+P0298,2026-01-22,Neurology,Female,22,Stroke,12,Discharged,13890.39
+P0299,2026-03-09,Pediatrics,Male,83,Viral Infection,69,Admitted,16871.28
+P0300,2026-01-09,Neurology,Male,18,Dizziness,42,Discharged,723.97
